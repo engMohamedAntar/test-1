@@ -4,4 +4,4 @@ services:
       context: .
       target: development
     volumes:
-      - .:/app:ro
+      - .:/app
