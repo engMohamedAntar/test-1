@@ -41,6 +41,9 @@ client.connect().then(() => {
 //   res.send(`Data from redis is ${data}`);
 // });
 
+app.get("/", (req, res) => {
+  res.send("Welcome to the API");
+});
 app.use("/api/users", userRouter); 
 app.use("/api/auth", authRouter);
 
