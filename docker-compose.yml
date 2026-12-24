@@ -1,5 +1,6 @@
 services:
   node-app:
+    image: moantarnouh/node-app
     container_name: node-app-container
     ports:
       - "3000:3000"
