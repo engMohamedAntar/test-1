@@ -1,5 +1,6 @@
 services:
   node-app:
+    image: moantarnouh/node-app
     build: 
       context: .
       target: development
